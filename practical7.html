@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Portal</title>
+</head>
+<body>
+
+    <h1>Student Registration Portal</h1>
+
+    <form>
+        <label>Full Name:</label><br>
+        <input type="text" name="fullname" required minlength="3" maxlength="50"><br><br>
+
+        <label>Email Address:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <label>Password:</label><br>
+        <input type="password" name="password" required minlength="6" maxlength="20"><br><br>
+
+        <label>Age:</label><br>
+        <input type="number" name="age" min="17" max="30" required><br><br>
+
+        <label>Roll Number (4 digits):</label><br>
+        <input type="text" name="rollno" pattern="[0-9]{4}" required><br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="male" required> Male
+        <input type="radio" name="gender" value="female"> Female<br><br>
+
+        <label>Hobbies:</label><br>
+        <input type="checkbox" name="hobby" value="reading"> Reading
+        <input type="checkbox" name="hobby" value="coding"> Coding
+        <input type="checkbox" name="hobby" value="sports"> Sports<br><br>
+
+        <label>Department:</label><br>
+        <select name="department" required>
+            <option value="">Select Department</option>
+            <option value="cs">Computer Science</option>
+            <option value="it">Information Technology</option>
+            <option value="ece">Electronics</option>
+        </select><br><br>
+
+        <label>Address:</label><br>
+        <textarea name="address" rows="4" cols="30" required maxlength="150"></textarea><br><br>
+
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,15 @@
+A client is a computer, laptop, workstation, or mobile device that users use to access applications and services. It sends requests to a server and relies on the server for resources such as files, databases, printers, and applications.
+A Server is a computer or software program that provides services, resources, or data to other computers (called clients) over a network.
+
+
+
+Types of client-server architecture are:
+2-Tier Architecture (Client ↔ Server)
+   In a 2-tier architecture, the application is divided between two systems:
+              Client (User's Computer)
+              Server (Database Server)
+3-tier architecture
+   3-tier architecture, the application is divided into three separate layers, each        running independently.
+              Presentation layer
+              Database layer
+

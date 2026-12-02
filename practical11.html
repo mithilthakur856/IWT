@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Styling Demonstration</title>
+    
+    <!-- External CSS link -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333333;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .internal-box {
+            background-color: #e2e8f0;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        h2 {
+            color: #2b6cb0;
+            font-size: 24px;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Inline CSS Demonstration -->
+    <h1 style="color: #ffffff; background-color: #2b6cb0; padding: 15px; text-align: center; font-size: 32px;">CSS Styling Demonstration</h1>
+
+    <!-- Internal CSS Demonstration -->
+    <div class="internal-box">
+        <h2>Internal CSS Section</h2>
+        <p>This section is styled using an internal <strong>&lt;style&gt;</strong> tag placed in the head section of the document.</p>
+    </div>
+
+    <!-- External CSS Demonstration -->
+    <div class="external-box">
+        <h2>External CSS Section</h2>
+        <p>This section is styled using an external stylesheet (<code>style.css</code>) linked via the <strong>&lt;link&gt;</strong> tag.</p>
+    </div>
+
+    <!-- Typography and Selectors Demonstration -->
+    <div class="typography-section">
+        <h2>Typography & Text Styling</h2>
+        <p class="highlight-text">This paragraph demonstrates custom text styling including font size, line height, letter spacing, and color units.</p>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Accessible Student Portal for course registration, navigation, and feedback.">
+    <title>Accessible Student Portal</title>
+</head>
+<body>
+
+    <header>
+        <h1>Student Portal Dashboard</h1>
+        <p>Welcome back to your academic hub.</p>
+    </header>
+
+    <nav aria-label="Main Navigation">
+        <ul>
+            <li><a href="#dashboard">Dashboard</a></li>
+            <li><a href="#courses">My Courses</a></li>
+            <li><a href="#feedback">Feedback</a></li>
+            <li><a href="#support">Support</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="dashboard">
+            <h2>Announcements</h2>
+            <article>
+                <h3>Semester Registration Open</h3>
+                <p>Please ensure you complete your course registration before the end of the week.</p>
+            </article>
+        </section>
+
+        <section id="courses">
+            <h2>Enrolled Courses</h2>
+            <ul>
+                <li>Computer Science 101 - Dr. Sharma</li>
+                <li>Web Development Fundamentals - Prof. Verma</li>
+            </ul>
+        </section>
+
+        <section id="feedback">
+            <h2>Student Feedback Form</h2>
+            <form>
+                <label for="fullname">Student Name:</label><br>
+                <input type="text" id="fullname" name="fullname" required minlength="3" maxlength="50" aria-required="true"><br><br>
+
+                <label for="email">Email Address:</label><br>
+                <input type="email" id="email" name="email" required aria-required="true"><br><br>
+
+                <fieldset>
+                    <legend>Rating:</legend>
+                    <input type="radio" id="rating-excellent" name="rating" value="excellent" required>
+                    <label for="rating-excellent">Excellent</label>
+                    <input type="radio" id="rating-good" name="rating" value="good">
+                    <label for="rating-good">Good</label>
+                    <input type="radio" id="rating-average" name="rating" value="average">
+                    <label for="rating-average">Average</label>
+                </fieldset><br>
+
+                <label for="message">Feedback Message:</label><br>
+                <textarea id="message" name="message" rows="4" cols="30" required maxlength="200" aria-required="true"></textarea><br><br>
+
+                <button type="submit">Submit Feedback</button>
+                <button type="reset">Reset</button>
+            </form>
+        </section>
+
+        <aside>
+            <h2>Quick Support</h2>
+            <p>If you encounter technical issues with your portal, contact the IT helpdesk immediately.</p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Student Portal. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

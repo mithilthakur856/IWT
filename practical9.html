@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Student Portal for course registration, navigation, and feedback.">
+    <title>Student Portal</title>
+</head>
+<body>
+
+    <header>
+        <h1>Student Portal Dashboard</h1>
+        <p>Welcome back to your academic hub.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#dashboard">Dashboard</a></li>
+            <li><a href="#courses">My Courses</a></li>
+            <li><a href="#feedback">Feedback</a></li>
+            <li><a href="#support">Support</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="dashboard">
+            <h2>Announcements</h2>
+            <article>
+                <h3>Semester Registration Open</h3>
+                <p>Please ensure you complete your course registration before the end of the week.</p>
+            </article>
+        </section>
+
+        <section id="courses">
+            <h2>Enrolled Courses</h2>
+            <ul>
+                <li>Computer Science 101 - Dr. Sharma</li>
+                <li>Web Development Fundamentals - Prof. Verma</li>
+            </ul>
+        </section>
+
+        <section id="feedback">
+            <h2>Student Feedback Form</h2>
+            <form>
+                <label>Student Name:</label><br>
+                <input type="text" name="fullname" required minlength="3" maxlength="50"><br><br>
+
+                <label>Email Address:</label><br>
+                <input type="email" name="email" required><br><br>
+
+                <label>Rating:</label><br>
+                <input type="radio" name="rating" value="excellent" required> Excellent
+                <input type="radio" name="rating" value="good"> Good
+                <input type="radio" name="rating" value="average"> Average<br><br>
+
+                <label>Feedback Message:</label><br>
+                <textarea name="message" rows="4" cols="30" required maxlength="200"></textarea><br><br>
+
+                <button type="submit">Submit Feedback</button>
+                <button type="reset">Reset</button>
+            </form>
+        </section>
+
+        <aside>
+            <h2>Quick Support</h2>
+            <p>If you encounter technical issues with your portal, contact the IT helpdesk immediately.</p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Student Portal. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
